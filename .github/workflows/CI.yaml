@@ -52,3 +52,16 @@ jobs:
         run: deno lint scripts/*.ts
       - name: Type-check
         run: deno check scripts/*.ts
+
+  prettier:
+    name: Prettier
+    runs-on: ubuntu-26.04
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+      - name: Setup Node.js environment
+        uses: actions/setup-node@v7
+        with:
+          node-version: 26
+      - name: Run formatter in check mode
+        run: npx prettier -c "**.{json5,md,yaml,yml}"
