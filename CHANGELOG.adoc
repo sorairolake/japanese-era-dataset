@@ -16,6 +16,10 @@ project adheres to https://calver.org/[Calendar Versioning].
 
 == {compare-url}/v2025.09.01\...HEAD[Unreleased]
 
+=== Removed
+
+* Remove `yaml2json.ts` ({pull-request-url}/103[#103])
+
 === Fixed
 
 * Change `start` of `meiji` to `1868-10-23` ({pull-request-url}/89[#89])
