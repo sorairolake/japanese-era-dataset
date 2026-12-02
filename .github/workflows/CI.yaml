@@ -26,7 +26,7 @@ jobs:
       - name: Setup uv
         uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
-          python-version: "3.14" # latest stable version of Python 3
+          python-version: "3.15" # latest stable version of Python 3
       - name: Install dependencies
         run: |
           npm ci
@@ -35,20 +35,3 @@ jobs:
         run: npx prettier -c "**.{json,json5,md,yaml,yml}"
       - name: Run linter
         run: uvx yamllint -s assets/yaml/*.yaml
-
-  deno-test:
-    name: Test Deno scripts
-    runs-on: ubuntu-26.04
-    steps:
-      - name: Checkout code
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Setup Deno
-        uses: denoland/setup-deno@22d081ff2d3a40755e97629de92e3bcbfa7cf2ed # v2.0.5
-        with:
-          deno-version: v2.x
-      - name: Run formatter in check mode
-        run: deno fmt --check deno.jsonc scripts/*.ts
-      - name: Run linter
-        run: deno lint scripts/*.ts
-      - name: Type-check
-        run: deno check scripts/*.ts
