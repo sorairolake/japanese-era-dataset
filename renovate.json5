@@ -12,9 +12,6 @@
     ":configMigration",
   ],
   minimumReleaseAge: "7 days",
-  deno: {
-    extends: [":maintainLockFilesWeekly"],
-  },
   npm: {
     extends: [":maintainLockFilesWeekly"],
   },

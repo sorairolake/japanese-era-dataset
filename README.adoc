@@ -12,7 +12,6 @@
 :jawp-article-url: {jawp-url}/wiki/%E5%85%83%E5%8F%B7%E4%B8%80%E8%A6%A7_(%E6%97%A5%E6%9C%AC)
 :assets-dir: assets
 :yaml-dir: {assets-dir}/yaml
-:deno-url: https://deno.com/
 :enwp-url: https://en.wikipedia.org
 :enwp-article-url: {enwp-url}/wiki/Japanese_era_name
 :reuse-spec-url: https://reuse.software/spec-3.3/
@@ -121,18 +120,6 @@ link:{yaml-dir}/edo.yaml[]::
 link:{yaml-dir}/modern.yaml[]::
 
   明治以降の元号を含みます。
-
-=== 他のフォーマットへの変換
-
-このプロジェクトにはYAMLファイルをJSONファイルに変換するためのlink:{deno-url}[Deno]スクリプトが含まれています。
-
-.JSONファイルへ変換
-[source,sh]
-----
-./scripts/yaml2json.ts
-----
-
-JSONファイルは``{assets-dir}/json``ディレクトリに出力されます。
 
 == ソースコード
 
