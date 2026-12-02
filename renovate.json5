@@ -14,12 +14,6 @@
   minimumReleaseAge: "7 days",
   deno: {
     extends: [":maintainLockFilesWeekly"],
-    packageRules: [
-      {
-        matchDatasources: ["npm"],
-        enabled: false,
-      },
-    ],
   },
   npm: {
     extends: [":maintainLockFilesWeekly"],
