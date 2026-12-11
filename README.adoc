@@ -6,7 +6,7 @@
 :github-url: https://github.com
 :project-url: {github-url}/sorairolake/japanese-era-dataset
 :shields-url: https://img.shields.io
-:ci-badge: {shields-url}/github/actions/workflow/status/sorairolake/japanese-era-dataset/CI.yaml?branch=develop&style=for-the-badge&logo=github&label=CI
+:ci-badge: {shields-url}/github/actions/workflow/status/sorairolake/japanese-era-dataset/ci.yaml?branch=develop&style=for-the-badge&logo=github&label=CI
 :ci-url: {project-url}/actions?query=branch%3Adevelop+workflow%3ACI++
 :jawp-url: https://ja.wikipedia.org
 :jawp-article-url: {jawp-url}/wiki/%E5%85%83%E5%8F%B7%E4%B8%80%E8%A6%A7_(%E6%97%A5%E6%9C%AC)
